@@ -4,9 +4,8 @@ HERE = pathlib.Path(__file__).parent
 IK_CONFIG_ROOT = HERE / "ik_configs"
 ASSET_ROOT = HERE / ".." / "assets"
 CIBO_GR1T2_XML = (
-    HERE.parents[1]
-    / "GR00T-WholeBodyControl"
-    / "gear_sonic/data/assets/robot_description/mjcf/gr1t2.xml"
+    HERE.parents[2]
+    / "cibo/contents/assets/robots/humanoid/gr1t2/mjcf/gr1t2_motion_32dof.xml"
 )
 
 ROBOT_XML_DICT = {

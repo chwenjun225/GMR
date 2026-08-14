@@ -9,9 +9,8 @@ CONFIG_PATH = (
     / "general_motion_retargeting/ik_configs/smplx_to_gr1t2.json"
 )
 MJCF_PATH = (
-    GMR_ROOT.parent
-    / "GR00T-WholeBodyControl"
-    / "gear_sonic/data/assets/robot_description/mjcf/gr1t2.xml"
+    GMR_ROOT.parents[1]
+    / "cibo/contents/assets/robots/humanoid/gr1t2/mjcf/gr1t2_motion_32dof.xml"
 )
 
 
